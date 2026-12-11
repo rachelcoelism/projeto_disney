@@ -1,0 +1,36 @@
+@use 'variaveis';
+
+.footer {
+    padding: 36px 5.6vw 48px;
+    border-top: 1px solid variaveis.$corBorda;
+    text-align: center;
+
+    &__container {
+        max-width: 960px;
+        margin: 0 auto;
+    }
+
+    &__links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 22px;
+        margin-bottom: 16px;
+
+        a {
+            color: variaveis.$corTextoSecundario;
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.2s ease;
+
+            &:hover {
+                color: variaveis.$corTextoPrincipal;
+            }
+        }
+    }
+
+    &__copy {
+        font-size: 0.825rem;
+        color: variaveis.$corTextoSecundario;
+    }
+}

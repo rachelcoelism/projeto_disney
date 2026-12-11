@@ -1,0 +1,105 @@
+@use 'variaveis';
+
+.watch {
+    padding: 5.6vw;
+    border-top: 1px solid variaveis.$corBorda;
+    border-bottom: 1px solid variaveis.$corBorda;
+    background-color: rgba(12, 16, 33, 0.45);
+
+    @media (max-width: 768px) {
+        padding: 40px 16px;
+    }
+
+    &__container {
+        max-width: 1120px;
+        margin: 0 auto;
+    }
+
+    h2 {
+        font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+        color: variaveis.$corTextoPrincipal;
+        margin-bottom: 14px;
+    }
+
+    &__intro {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: variaveis.$corTextoSecundario;
+        margin-bottom: 28px;
+        max-width: 860px;
+    }
+
+    &__table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        border-radius: 8px;
+        border: 1px solid variaveis.$corBorda;
+        background-color: variaveis.$corSuperficie;
+    }
+
+    &__table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 680px;
+
+        th,
+        td {
+            padding: 16px 20px;
+            text-align: left;
+            border-bottom: 1px solid variaveis.$corBorda;
+            font-size: 0.9375rem;
+            line-height: 1.5;
+            vertical-align: middle;
+        }
+
+        th {
+            background-color: rgba(0, 99, 229, 0.16);
+            color: variaveis.$corTextoPrincipal;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            font-size: 0.8125rem;
+        }
+
+        td {
+            color: variaveis.$corTextoSecundario;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+    }
+
+    &__option {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        color: variaveis.$corTextoPrincipal;
+    }
+
+    &__option-icon {
+        width: 22px;
+        height: 22px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    &__devices {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+
+        img {
+            width: 20px;
+            height: 20px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        span {
+            color: variaveis.$corTextoSecundario;
+        }
+    }
+}

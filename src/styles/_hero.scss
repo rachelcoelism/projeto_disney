@@ -1,0 +1,79 @@
+@use 'variaveis';
+
+.hero {
+    position: relative;
+    min-height: 82vh;
+    padding: 5.6vw;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin-top: -68px;
+
+    @media (max-width: 768px) {
+        min-height: 70vh;
+        padding: 96px 16px 40px;
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background:
+            linear-gradient(90deg, rgba(4, 7, 20, 0.94) 0%, rgba(4, 7, 20, 0.72) 52%, rgba(4, 7, 20, 0.35) 100%),
+            linear-gradient(180deg, rgba(4, 7, 20, 0.25) 0%, rgba(4, 7, 20, 1) 100%);
+        z-index: 1;
+    }
+
+    &__bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        z-index: 0;
+    }
+
+    &__content {
+        position: relative;
+        z-index: 2;
+        max-width: 680px;
+    }
+
+    &__badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #7eb8ff;
+        margin-bottom: 12px;
+    }
+
+    &__title {
+        font-size: clamp(2.1rem, 4.5vw, 3.6rem);
+        font-weight: 700;
+        line-height: 1.1;
+        color: variaveis.$corTextoPrincipal;
+        margin-bottom: 12px;
+    }
+
+    &__meta {
+        font-size: 0.95rem;
+        color: variaveis.$corTextoSecundario;
+        margin-bottom: 18px;
+    }
+
+    &__sinopse {
+        font-size: 1rem;
+        line-height: 1.65;
+        color: variaveis.$corTextoPrincipal;
+        margin-bottom: 28px;
+    }
+
+    &__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+}

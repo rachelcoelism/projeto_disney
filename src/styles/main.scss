@@ -1,0 +1,73 @@
+@use 'variaveis';
+@use 'header';
+@use 'hero';
+@use 'shows';
+@use 'dispositivos';
+@use 'faq';
+@use 'footer';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: variaveis.$fontePrincipal;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: variaveis.$corDeFundo;
+    color: variaveis.$corTextoSecundario;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: variaveis.$corTextoPrincipal;
+    background-color: variaveis.$corDeFundoBotaoPrimario;
+    border: 1px solid variaveis.$corDeFundoBotaoPrimario;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+
+    &:hover {
+        background-color: #773bff;
+        border-color: #773bff;
+    }
+
+    &--secondary {
+        background-color: variaveis.$corDeFundoBotaoSecundario;
+        border-color: variaveis.$corDeFundoBotaoSecundario;
+
+        &:hover {
+            background-color: #0b73f9;
+            border-color: #0b73f9;
+        }
+    }
+
+    &--dark {
+        background-color: variaveis.$corDeFundoBotaoDark;
+        border-color: variaveis.$corTextoPrincipal;
+
+        &:hover {
+            background-color: variaveis.$corTextoPrincipal;
+            color: variaveis.$corDeFundo;
+        }
+    }
+}

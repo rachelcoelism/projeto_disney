@@ -1,0 +1,103 @@
+@use 'variaveis';
+
+.shows {
+    padding: 2vw 5.6vw 5.6vw;
+
+    @media (max-width: 768px) {
+        padding: 24px 16px 40px;
+    }
+
+    &__tabs {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+        margin-bottom: 36px;
+
+        @media (max-width: 768px) {
+            gap: 14px;
+        }
+
+        &__button {
+            color: variaveis.$corTextoSecundario;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            border: none;
+            border-bottom: 4px solid transparent;
+            padding: 8px 4px 12px;
+            background: transparent;
+            cursor: pointer;
+            transition: color 0.25s ease, border-color 0.25s ease;
+
+            @media (max-width: 768px) {
+                font-size: 0.9rem;
+            }
+
+            &:hover {
+                color: variaveis.$corTextoPrincipal;
+            }
+
+            &--is-active {
+                color: variaveis.$corTextoPrincipal;
+                border-bottom-color: variaveis.$corTextoPrincipal;
+            }
+        }
+    }
+
+    &__list {
+        display: none;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+
+        @media (max-width: 960px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 640px) {
+            grid-template-columns: 1fr;
+        }
+
+        &--is-active {
+            display: grid;
+        }
+
+        &__item {
+            background-color: variaveis.$corCard;
+            border: 1px solid variaveis.$corBorda;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+
+            &:hover {
+                transform: translateY(-4px);
+                border-color: rgba(249, 249, 249, 0.45);
+            }
+
+            img {
+                width: 100%;
+                aspect-ratio: 16 / 10;
+                object-fit: cover;
+            }
+        }
+    }
+
+    &__list__info {
+        padding: 20px;
+
+        h3 {
+            font-size: 1.15rem;
+            color: variaveis.$corTextoPrincipal;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            color: variaveis.$corTextoSecundario;
+        }
+    }
+}
